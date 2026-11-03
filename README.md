@@ -10,7 +10,7 @@
 
 
 #### 关于我:
-- 🙋 Android 程序员，学过React Native \ Jenkins \ Python
+- 🙋 Android 程序员，学过React Native \ Flutter \ Python
 - 深入研究Kotlin 协程，构建协程思维模型
 - 正在学习Jetpack，Jetpack Compose
 - 正在研究性能优化相关领域
